@@ -1,0 +1,51 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Theme 1: Warm Mushaf Parchment & Emerald
+val ParchmentBackground = Color(0xFFFAF6EE)
+val ParchmentSurface = Color(0xFFF3ECE0)
+val ParchmentSurfaceVariant = Color(0xFFE9DFCE)
+val ParchmentPrimary = Color(0xFF0F5132)
+val ParchmentOnPrimary = Color(0xFFFFFFFF)
+val ParchmentPrimaryContainer = Color(0xFFD2E8DA)
+val ParchmentOnPrimaryContainer = Color(0xFF082D1B)
+val ParchmentSecondary = Color(0xFFB3842D)
+val ParchmentSecondaryContainer = Color(0xFFF5E6C4)
+val ParchmentOnBackground = Color(0xFF1D2420)
+val ParchmentOnSurfaceVariant = Color(0xFF535E57)
+val ParchmentOutline = Color(0xFFCBBFA8)
+val ParchmentGold = Color(0xFFC89B3C)
+val ParchmentActiveAyahBg = Color(0xFFE7F2EA)
+
+// Theme 2: Royal Night & Gold
+val NightBackground = Color(0xFF0C1219)
+val NightSurface = Color(0xFF141D28)
+val NightSurfaceVariant = Color(0xFF1D2836)
+val NightPrimary = Color(0xFFE5B95C)
+val NightOnPrimary = Color(0xFF1A1405)
+val NightPrimaryContainer = Color(0xFF3B3017)
+val NightOnPrimaryContainer = Color(0xFFFCE4A6)
+val NightSecondary = Color(0xFF45B69C)
+val NightSecondaryContainer = Color(0xFF143832)
+val NightOnBackground = Color(0xFFF2EDE4)
+val NightOnSurfaceVariant = Color(0xFFA7B3C2)
+val NightOutline = Color(0xFF2F3D4F)
+val NightGold = Color(0xFFE5B95C)
+val NightActiveAyahBg = Color(0xFF1F2B38)
+
+// Theme 3: Modern Crisp Sage
+val SageBackground = Color(0xFFF8FAF9)
+val SageSurface = Color(0xFFFFFFFF)
+val SageSurfaceVariant = Color(0xFFE7EFEA)
+val SagePrimary = Color(0xFF1B6B52)
+val SageOnPrimary = Color(0xFFFFFFFF)
+val SagePrimaryContainer = Color(0xFFD6EDE3)
+val SageOnPrimaryContainer = Color(0xFF0B3528)
+val SageSecondary = Color(0xFFC49234)
+val SageSecondaryContainer = Color(0xFFF7EBD2)
+val SageOnBackground = Color(0xFF14211D)
+val SageOnSurfaceVariant = Color(0xFF4E615A)
+val SageOutline = Color(0xFFC4D4CC)
+val SageGold = Color(0xFFC49234)
+val SageActiveAyahBg = Color(0xFFE3F2EB)

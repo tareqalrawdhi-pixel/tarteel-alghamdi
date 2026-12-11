@@ -1,0 +1,14 @@
+مصدر مشروع AI Studio الذي نزله المستخدم:
+- الملف: /home/ubuntu/Downloads/ترتيل-القرآن---سعد-الغامدي (3).zip
+- يحتوي مشروع Android كاملًا، quran_data.json بحجم 1,463,914 بايت، وverified_ayah_timings.json بحجم 75,131 بايت، ولا يحتوي صوتيات.
+
+مصدر الصوتيات:
+- https://github.com/tareqalrawdhi-pixel/sawtiyat-alghamdi/
+- local clone: /home/ubuntu/work/sawtiyat-alghamdi
+- commit: 182108e Add original Saad Al-Ghamdi audio and ayah timings
+- audio files: audio/001.amr through audio/114.amr (114 files), total repository size about 227M including .git
+- verified_ayah_timings.json موجود أيضًا في المستودع.
+
+المشروع الجديد:
+- /home/ubuntu/work/tarteel-alghamdi
+- لا يوجد تعديل على /home/ubuntu/work/android أو /home/ubuntu/work/quran-madinah-site في هذه المهمة.

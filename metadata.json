@@ -1,0 +1,8 @@
+{
+  "name": "ترتيل القرآن - سعد الغامدي",
+  "description": "تطبيق احترافي للاستماع إلى القرآن الكريم بتلاوة الشيخ سعد الغامدي بدون إنترنت مع عرض الآيات المتزامنة بالخط القرآني وإدارة تنزيل القراء الموثوقين.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
